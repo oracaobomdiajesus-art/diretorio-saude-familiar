@@ -8,28 +8,59 @@
 <link rel="stylesheet" href="/estilo.css">
 </head>
 <body>
-<main class="cartao">
-  <h1>🩺 Diretório Saúde Familiar</h1>
-  <p class="sub">Índice da família. As fichas ficam no Notion e os arquivos no Google Drive.</p>
+<main class="painel">
+  <header class="topo">
+    <h1>🩺 Diretório Saúde Familiar</h1>
+    <a class="sair" href="/sair">Sair</a>
+  </header>
+  <p class="sub">Atalhos da família. As fichas ficam no Notion e os arquivos no Google Drive.</p>
 
-  <h2>Fichas no Notion</h2>
-  <ul class="links">
-    <li><a href="https://app.notion.com/p/430c3f94085f818583feee3cd7e84df6" target="_blank" rel="noopener">📖 Página principal</a></li>
-    <li><a href="https://app.notion.com/p/430c3f94085f818cb38cd29a68fdaaf1" target="_blank" rel="noopener">👤 Luis</a></li>
-    <li><a href="https://app.notion.com/p/430c3f94085f81be9cf2c25b1d5edb9b" target="_blank" rel="noopener">👤 Izaura</a></li>
-    <li><a href="https://app.notion.com/p/430c3f94085f81579553d8f86bfee3af" target="_blank" rel="noopener">👤 Alana</a></li>
-    <li><a href="https://app.notion.com/p/430c3f94085f815b8e05ffeac2cbbdd5" target="_blank" rel="noopener">👤 Samuel</a></li>
-    <li><a href="https://app.notion.com/p/430c3f94085f81839566db8dc355b4e3" target="_blank" rel="noopener">🗂️ Exames a classificar</a></li>
-  </ul>
+  <h2>Fichas da família</h2>
+  <div class="grade">
+    <section class="pessoa">
+      <h3><span class="inicial">L</span>Luis</h3>
+      <div class="acoes"><a class="btn notion" href="https://app.notion.com/p/430c3f94085f818cb38cd29a68fdaaf1" target="_blank" rel="noopener">📖 Ficha no Notion</a><a class="btn drive" href="https://drive.google.com/file/d/1iQ0f5K3CC0JAqDvmn7cVOWg3fduXxMLZ/view" target="_blank" rel="noopener">📄 Ficha no Drive</a></div>
+    </section>
+    <section class="pessoa">
+      <h3><span class="inicial">I</span>Izaura</h3>
+      <div class="acoes"><a class="btn notion" href="https://app.notion.com/p/430c3f94085f81be9cf2c25b1d5edb9b" target="_blank" rel="noopener">📖 Ficha no Notion</a><a class="btn drive" href="https://drive.google.com/file/d/1pHvpWVU2R8720SeiJ29hx388V343tpNi/view" target="_blank" rel="noopener">📄 Ficha no Drive</a></div>
+    </section>
+    <section class="pessoa">
+      <h3><span class="inicial">A</span>Alana</h3>
+      <div class="acoes"><a class="btn notion" href="https://app.notion.com/p/430c3f94085f81579553d8f86bfee3af" target="_blank" rel="noopener">📖 Ficha no Notion</a><a class="btn drive" href="https://drive.google.com/file/d/19PBxq-Ry6tMgKPrz2ejeOLhkbzAc5xAd/view" target="_blank" rel="noopener">📄 Ficha no Drive</a></div>
+    </section>
+    <section class="pessoa">
+      <h3><span class="inicial">S</span>Samuel</h3>
+      <div class="acoes"><a class="btn notion" href="https://app.notion.com/p/430c3f94085f815b8e05ffeac2cbbdd5" target="_blank" rel="noopener">📖 Ficha no Notion</a><a class="btn drive" href="https://drive.google.com/file/d/1_1TvcXj8FP8E8SJaq7r5ykiuo3Vp_rfl/view" target="_blank" rel="noopener">📄 Ficha no Drive</a></div>
+    </section>
+  </div>
 
-  <h2>Arquivos no Google Drive</h2>
-  <ul class="links">
-    <li><a href="https://drive.google.com/drive/folders/1U5-zthWbhLacI064x1KoZ9OXXfUOEDJZ" target="_blank" rel="noopener">📁 Pasta principal</a></li>
-    <li><a href="https://drive.google.com/drive/folders/1cB8woBgjBj52k9mApnA1IxfDLyqQ_OSh" target="_blank" rel="noopener">📎 Anexos (fotos e PDFs dos exames)</a></li>
-  </ul>
+  <h2>Exames e arquivos</h2>
+  <div class="grade">
+    <section class="pessoa">
+      <h3><span class="inicial">🗂️</span>Exames a classificar</h3>
+      <div class="acoes"><a class="btn notion" href="https://app.notion.com/p/430c3f94085f81839566db8dc355b4e3" target="_blank" rel="noopener">📖 No Notion</a><a class="btn drive" href="https://drive.google.com/file/d/1JofeJQ-UNU0t1ApjQz8fUhJRhg_uiGeg/view" target="_blank" rel="noopener">📄 No Drive</a></div>
+    </section>
+    <section class="pessoa">
+      <h3><span class="inicial">📎</span>Anexos</h3>
+      <p class="desc">Fotos e PDFs dos exames</p>
+      <div class="acoes"><a class="btn drive" href="https://drive.google.com/drive/folders/1cB8woBgjBj52k9mApnA1IxfDLyqQ_OSh" target="_blank" rel="noopener">📁 Abrir pasta</a></div>
+    </section>
+  </div>
+
+  <h2>Páginas principais</h2>
+  <div class="grade">
+    <section class="pessoa">
+      <h3><span class="inicial">🩺</span>Tudo no Notion</h3>
+      <div class="acoes"><a class="btn notion" href="https://app.notion.com/p/430c3f94085f818583feee3cd7e84df6" target="_blank" rel="noopener">📖 Página principal</a></div>
+    </section>
+    <section class="pessoa">
+      <h3><span class="inicial">📁</span>Tudo no Drive</h3>
+      <div class="acoes"><a class="btn drive" href="https://drive.google.com/drive/folders/1U5-zthWbhLacI064x1KoZ9OXXfUOEDJZ" target="_blank" rel="noopener">📁 Pasta principal</a></div>
+    </section>
+  </div>
 
   <p class="nota">Para abrir os links, a pessoa precisa ter acesso no Notion e no Drive.</p>
-  <p class="sair"><a href="/sair">Sair</a></p>
 </main>
 </body>
 </html>
